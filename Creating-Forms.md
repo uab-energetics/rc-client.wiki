@@ -28,7 +28,5 @@ Each of these types can have additional meta-data attached.
 Let's look at how we might implement something like this:
 "Question A should only display if Question B equals 'Yes'"
 
-match('/path/to/*/questions')
-  .show()
-  .filter(Q => Q.parent().type !== 'select' )
-  .hide()
+equals(data, values)
+find({ path, workDir })
